@@ -1,0 +1,99 @@
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .container > .slider-wrapper,
+    .container > p,
+    .container > h2,
+    .container > h3,
+    .container > .nav-card-container {
+      will-change: transform, opacity, filter;
+    }
+    .container > .slider-wrapper {
+      opacity: 0;
+      transform: translateY(90px) scale(0.95);
+      animation: mediaFloatReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 34%;
+    }
+    .container > p {
+      opacity: 0;
+      transform: translateY(35px);
+      animation: fadeInSlide linear both;
+      animation-timeline: view();
+      animation-range: entry 8% cover 35%;
+    }
+    .container > h2 {
+      opacity: 0;
+      filter: blur(10px);
+      transform: translateY(60px);
+      animation: headingReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 28%;
+    }
+    .container > h3 {
+      opacity: 0;
+      transform: translateY(45px) scale(0.96);
+      animation: lineFocusReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 8% cover 30%;
+    }
+    .container > .nav-card-container {
+      opacity: 0;
+      transform: translateY(70px) scale(0.96);
+      animation: buttonTrayReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 12% cover 42%;
+    }
+  }
+}
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes mediaFloatReveal {
+  from {
+    opacity: 0;
+    transform: translateY(90px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes headingReveal {
+  from {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+@keyframes lineFocusReveal {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes buttonTrayReveal {
+  from {
+    opacity: 0;
+    transform: translateY(70px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

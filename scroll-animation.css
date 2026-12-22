@@ -1,0 +1,356 @@
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    #Sejarah .header-box,
+    #Sejarah .video-masjid,
+    #Sejarah .story-card,
+    #Arsitektur .header-box,
+    #Arsitektur .story-card,
+    #Artikel .header-box,
+    #Artikel .card-artikel,
+    #Artikel .btn-baca,
+    #Galeri .header-box,
+    #Galeri .galeri-item,
+    #Lokasi .header-box,
+    #Lokasi .maps {
+      will-change: transform, opacity, filter;
+    }
+
+    #Sejarah .header-box {
+      opacity: 0;
+      filter: blur(10px);
+      transform: translateY(65px);
+      animation: headingReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 32%;
+    }
+
+    #Sejarah .video-masjid {
+      opacity: 0;
+      transform: translateX(-80px) scale(0.94);
+      animation: mediaSweepReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 8% cover 40%;
+    }
+
+    #Sejarah .story-card:nth-child(1) {
+      opacity: 0;
+      transform: translateX(-70px) rotate(-2deg);
+      animation: driftLeftReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 12% cover 34%;
+    }
+
+    #Sejarah .story-card:nth-child(2) {
+      opacity: 0;
+      transform: translateY(75px) scale(0.94);
+      animation: cardLiftReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 18% cover 40%;
+    }
+
+    #Sejarah .story-card:nth-child(3) {
+      opacity: 0;
+      transform: translateX(70px) rotate(2deg);
+      animation: driftRightReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 24% cover 46%;
+    }
+
+    #Arsitektur .header-box {
+      opacity: 0;
+      transform: translateY(50px) scale(0.96);
+      animation: lineFocusReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 30%;
+    }
+
+    #Arsitektur .story-card:nth-child(1) {
+      opacity: 0;
+      transform: translateY(85px) rotate(-5deg);
+      animation: tiltRiseReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 12% cover 36%;
+    }
+
+    #Arsitektur .story-card:nth-child(2) {
+      opacity: 0;
+      filter: blur(10px);
+      transform: scale(0.88);
+      animation: centerBloomReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 18% cover 42%;
+    }
+
+    #Arsitektur .story-card:nth-child(3) {
+      opacity: 0;
+      transform: translateY(85px) rotate(5deg);
+      animation: tiltRiseRevealReverse linear both;
+      animation-timeline: view();
+      animation-range: entry 24% cover 48%;
+    }
+
+    #Artikel .header-box {
+      opacity: 0;
+      transform: translateY(55px);
+      animation: headingReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 28%;
+    }
+
+    #Artikel .card-artikel {
+      opacity: 0;
+      filter: blur(14px);
+      transform: translateY(85px) scale(0.95);
+      animation: featureCardReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 40%;
+    }
+
+    #Artikel .btn-baca {
+      opacity: 0;
+      transform: translateY(30px) scale(0.9);
+      animation: buttonPopReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 22% cover 45%;
+    }
+
+    #Galeri .header-box {
+      opacity: 0;
+      transform: translateY(45px);
+      animation: softRiseReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 26%;
+    }
+
+    #Galeri .galeri-item:nth-child(odd) {
+      opacity: 0;
+      transform: translateY(90px) rotate(-4deg) scale(0.9);
+      animation: galleryTiltReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 8% cover 35%;
+    }
+
+    #Galeri .galeri-item:nth-child(even) {
+      opacity: 0;
+      transform: translateY(90px) rotate(4deg) scale(0.9);
+      animation: galleryTiltRevealReverse linear both;
+      animation-timeline: view();
+      animation-range: entry 14% cover 40%;
+    }
+
+    #Lokasi .header-box {
+      opacity: 0;
+      filter: blur(10px);
+      transform: translateY(60px);
+      animation: headingReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 28%;
+    }
+
+    #Lokasi .maps {
+      opacity: 0;
+      transform: translateY(90px) scale(0.95);
+      animation: mapFloatReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 42%;
+    }
+  }
+}
+
+@supports (animation-timeline: scroll(root)) {
+  .icon-floot {
+    animation: munculPasScroll linear both;
+    animation-timeline: scroll(root);
+    animation-range: entry 0px exit 800px;
+  }
+}
+
+@keyframes softRiseReveal {
+  from {
+    opacity: 0;
+    transform: translateY(55px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes driftLeftReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-70px) rotate(-4deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) rotate(0);
+  }
+}
+
+@keyframes driftRightReveal {
+  from {
+    opacity: 0;
+    transform: translateX(70px) rotate(4deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) rotate(0);
+  }
+}
+
+@keyframes headingReveal {
+  from {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(65px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes mediaSweepReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-80px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes cardLiftReveal {
+  from {
+    opacity: 0;
+    transform: translateY(75px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes lineFocusReveal {
+  from {
+    opacity: 0;
+    letter-spacing: 0.08em;
+    transform: translateY(50px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes tiltRiseReveal {
+  from {
+    opacity: 0;
+    transform: translateY(85px) rotate(-5deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+}
+
+@keyframes tiltRiseRevealReverse {
+  from {
+    opacity: 0;
+    transform: translateY(85px) rotate(5deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+}
+
+@keyframes centerBloomReveal {
+  from {
+    opacity: 0;
+    filter: blur(10px);
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+  }
+}
+
+@keyframes featureCardReveal {
+  from {
+    opacity: 0;
+    filter: blur(14px);
+    transform: translateY(85px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes buttonPopReveal {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.9);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.03);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes galleryTiltReveal {
+  from {
+    opacity: 0;
+    transform: translateY(90px) rotate(-4deg) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0) scale(1);
+  }
+}
+
+@keyframes galleryTiltRevealReverse {
+  from {
+    opacity: 0;
+    transform: translateY(90px) rotate(4deg) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0) scale(1);
+  }
+}
+
+@keyframes mapFloatReveal {
+  from {
+    opacity: 0;
+    transform: translateY(90px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes munculPasScroll {
+  from {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
