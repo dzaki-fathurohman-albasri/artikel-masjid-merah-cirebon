@@ -2,7 +2,7 @@
 
 Website artikel informatif dan responsif yang mengulas sejarah, arsitektur unik, serta nilai budaya dari **Masjid Merah Panjunan** yang berlokasi di Cirebon, Jawa Barat. Proyek ini dirancang dengan tata letak bacaan yang nyaman, tipografi yang jelas, dan galeri visual untuk mengenalkan cagar budaya lokal kepada masyarakat luas.
 
-🔗 **[Lihat Live Demo di Sini](https://vercel.app)**
+🔗 **[Lihat Live Demo di Sini](https://artikel-masjid-merah-cirebon.vercel.app/)**
 
 ---
 
@@ -34,7 +34,7 @@ Website artikel informatif dan responsif yang mengulas sejarah, arsitektur unik,
 
 1. **Clone repositori ini**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/dzaki-fathurohman-albasri/artikel-masjid-merah-cirebon.git
    ```
 2. **Masuk ke direktori proyek**
    ```bash
