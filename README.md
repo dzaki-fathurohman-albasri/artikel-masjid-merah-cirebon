@@ -48,6 +48,5 @@ Website artikel informatif dan responsif yang mengulas sejarah, arsitektur unik,
 ## 📬 Kontak
 
 Tertarik berkolaborasi atau berdiskusi tentang proyek ini? Hubungi saya melalui:
-* **GitHub:** [Username Kamu](https://github.com)
-* **LinkedIn:** [Nama Kamu](https://linkedin.com)
-* **Email:** emailkamu@example.com
+* **GitHub:** [dzaki-fathurohman-albasri](https://github.com/dzaki-fathurohman-albasri)
+* **Email:** dzakifaisal11@gmail.com
