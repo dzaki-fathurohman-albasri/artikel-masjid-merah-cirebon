@@ -38,7 +38,7 @@ Website artikel informatif dan responsif yang mengulas sejarah, arsitektur unik,
    ```
 2. **Masuk ke direktori proyek**
    ```bash
-   cd masjid-merah-panjunan-web
+   cd artikel-masjid-merah-cirebon
    ```
 3. **Buka di browser**
    Klik dua kali file `index.html` untuk membukanya langsung di browser, atau jalankan menggunakan ekstensi *Live Server* di VS Code.
